@@ -9,3 +9,7 @@ ARCN has developed a standard protocol for monitoring muskox abundance and compo
 # Data Management
 
 Muskox survey methods have evolved over the last few decades. NPS retains data from early surveys in the form of spreadsheets and shapefiles. Survey units for these surveys are generally lacking or unavailable. The ARCN is making steady progress migrating data from these files into a relational database. When these data are fully imported, checked for quality and certified they will be made available to NPS scientists. Because muskox are a species of commercial interest NPS will withhold specific location data from the public, but we expect to publish derived products and datasets publicly.
+
+# Quality Control
+
+Quality control is done at every stage of the project life cycle and includes visual checks, preliminary data visualization, quality assurance controls on database ingestion, quality control database stored procedures and R scripts available in this repository.
